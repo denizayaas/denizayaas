@@ -1,72 +1,23 @@
-# Hi there 👋, I'm Deniz Ayas
+# Deniz Ayas
 
-## Front-end Developer
+Frontend developer in İzmir, Türkiye. I build web interfaces with React, Next.js and TypeScript. At Demirören Medya I contributed to 60+ digital projects, including frontend work for Milliyet and its e-paper. Earlier, I delivered responsive interfaces for 20+ client projects at Egegen.
 
-I am a Front-end Developer with 5+ years of professional experience building responsive, scalable, and user-focused web applications. I have worked on 60+ digital platform projects, focusing on modern UI development, performance optimization, SEO-friendly structures, QA processes, and maintainable frontend architecture.
+[Portfolio](https://denizayas.dev/) · [English CV](https://denizayas.dev/assets/documents/Deniz_Ayas_CV.pdf) · [Türkçe CV](https://denizayas.dev/assets/documents/Deniz_Ayas_CV_TR.pdf)
 
----
+## Selected projects
 
-### 🚀 About Me
+### ApplyTrack
 
-* 💻 I build modern, responsive, and user-focused web interfaces.
-* ⚛️ I work with React.js, Next.js, JavaScript, TypeScript, and modern frontend technologies.
-* 📊 I have contributed to 60+ digital platform projects.
-* 🧪 I have experience in QA processes, debugging, performance optimization, and SEO-focused development.
-* 🎯 I enjoy creating clean, scalable, and maintainable frontend architectures.
-* 🌐 Portfolio: https://denizayas.dev/
+A local-first job application tracker. Open a sample workspace, move a record between stages, filter by company or location, and export your shortlist as CSV. The React and TypeScript app keeps the sample data separate from personal records.
 
----
+[Try the demo](https://denizayas.dev/demos/applytrack/?demo=1) · [Source code](https://github.com/denizayaas/Apply-Track) · [Data and CSV tests](https://github.com/denizayaas/Apply-Track/blob/main/tests/pipeline.test.mjs)
 
-### 🛠️ Tech Stack
+### PulseBoard
 
-**Frontend:**
-HTML5, CSS3, JavaScript, TypeScript, React.js, Next.js, jQuery
+An analytics dashboard built with React, TypeScript and Recharts. Changing the reporting period updates revenue charts and summary cards from the same state. The demo uses sample data.
 
-**Styling & UI:**
-Tailwind CSS, SASS, LESS, Bootstrap, Responsive Design, Cross-browser Development
+[Try the demo](https://pulseboard-dashboard.vercel.app/) · [Source code](https://github.com/denizayaas/pulseboard-dashboard) · [Reporting-period implementation](https://github.com/denizayaas/pulseboard-dashboard/blob/main/src/App.tsx)
 
-**Tools & Workflow:**
-Git, NPM, Webpack, REST APIs, Agile Development, Remote Collaboration
+## Contact
 
-**Quality & Optimization:**
-Manual Testing, Debugging, QA Processes, SEO Principles, Performance Optimization
-
-**Design Collaboration:**
-Figma, Adobe XD, Photoshop, Pixel-perfect Implementation
-
----
-
-### 📌 Featured Projects
-
-#### PulseBoard — SaaS Analytics Dashboard
-
-A modern SaaS analytics dashboard built with React, Vite, TypeScript, Tailwind CSS, and Recharts. It includes responsive dashboard layouts, reusable UI components, data visualization, customer tables, search/filter interactions, and modern frontend best practices.
-
-* Live Demo: https://pulseboard-dashboard.vercel.app/
-* GitHub Repo: https://github.com/denizayaas/pulseboard-dashboard
-
-#### Portfolio Website
-
-A modern and responsive personal portfolio website built to showcase my frontend development experience, selected projects, technical skills, CV, and contact information.
-
-* Live Website: https://denizayas.dev/
-
----
-
-### 📫 Contact
-
-* Portfolio: https://denizayas.dev/
-* LinkedIn: https://www.linkedin.com/in/deniz-ayas-a57708213/
-* GitHub: https://github.com/denizayaas
-* Instagram: https://www.instagram.com/denizayaas/
-* Email: [denizayaas@gmail.com](mailto:denizayaas@gmail.com)
-
----
-
-### 📊 GitHub Stats
-
-![Deniz's GitHub Stats](https://github-readme-stats.vercel.app/api?username=denizayaas\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=denizayaas\&layout=compact\&theme=tokyonight)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=denizayaas\&theme=tokyonight)
+I’m interested in frontend roles in İzmir and remote teams hiring in Türkiye. Reach me at [denizayaas@gmail.com](mailto:denizayaas@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/deniz-ayas-a57708213/).
