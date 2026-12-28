@@ -32,7 +32,7 @@ An early-stage independent product developed by a three-person team (2022–2023
 
 [Portfolio case study](https://denizayas.dev/)
 
-## Additional open-source projects
+## Additional personal projects
 
 - [ApplyTrack](https://github.com/denizayaas/Apply-Track) — local-first job application tracker built with React and TypeScript, including CSV export and data tests.
 - [PulseBoard](https://github.com/denizayaas/pulseboard-dashboard) — React and TypeScript dashboard with interactive reporting periods and sample data.
